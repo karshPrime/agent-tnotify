@@ -6,30 +6,30 @@
 class Tnotify < Formula
   desc "Notifications and questions in a tmux popup, for panes nobody is watching"
   homepage "https://github.com/karnull/tnotify"
-  version "0.2.0"
+  version "0.2.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/karnull/tnotify/releases/download/v0.2.0/tnotify-macOS-apple-silicon"
-      sha256 "f9a2025b646c73f5f1aef5b1113de54a5f3eefcba8d2c4e4b80e7649f5ae76ae"
+      url "https://github.com/karnull/tnotify/releases/download/v0.2.1/tnotify-macOS-apple-silicon"
+      sha256 "12cd90c6d67cff8e3fefb5cd8ee5378f8553d63bab102882ba2b1953d74872a5"
     end
 
     on_intel do
-      url "https://github.com/karnull/tnotify/releases/download/v0.2.0/tnotify-macOS-intel"
-      sha256 "ae0f0930cd5b32b2c443b157e35607f3db8d5d063142a9806f7404f84401b060"
+      url "https://github.com/karnull/tnotify/releases/download/v0.2.1/tnotify-macOS-intel"
+      sha256 "4ff450b02e2d45701546f59918d189c9b44cfbb739be134786c40f0cc19d1277"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/karnull/tnotify/releases/download/v0.2.0/tnotify-linux-arm64"
-      sha256 "cdf308848e92dacb6c8d7b64337825739f60d1d1cf95752b54580bfdffdf20cf"
+      url "https://github.com/karnull/tnotify/releases/download/v0.2.1/tnotify-linux-arm64"
+      sha256 "d88245f853e40547eeab1a07bf269a6a860adc17dff60ea01ac2809dbde01036"
     end
 
     on_intel do
-      url "https://github.com/karnull/tnotify/releases/download/v0.2.0/tnotify-linux-x64"
-      sha256 "bf994c8cd147ae44fbf37f3b0e88b60ebd0eae62039faa9d9b28ee86fb5058f9"
+      url "https://github.com/karnull/tnotify/releases/download/v0.2.1/tnotify-linux-x64"
+      sha256 "2fd07f347e1253bf80afcebd5a5163ed3bda5b99b04de60a0725996df2538683"
     end
   end
 
